@@ -1,6 +1,6 @@
 {
   "name": "frostlink-ultimate-calculator",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "description": "英雄联盟海克斯大招流理论计算器，Cloudflare Pages 全球无限制静态分发",
